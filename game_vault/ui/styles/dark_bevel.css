@@ -1,0 +1,312 @@
+* {
+    outline-color: rgba(166, 118, 62, 0.45);
+}
+*:selected {
+    background-color: #b88246;
+    color: #ffffff;
+}
+window, dialog, .background, .app-background, scrolledwindow, viewport, flowbox, flowboxchild {
+    background-color: #f5f2eb;
+    color: #26231f;
+}
+headerbar.titlebar {
+    background-image: linear-gradient(to bottom, #faf8f3, #ede8de);
+    border-bottom: 1px solid #cfc8ba;
+    box-shadow: inset 0 1px 0 #ffffff, 0 1px 2px rgba(43, 39, 35, 0.06);
+    color: #26231f;
+}
+headerbar button.titlebutton {
+    background-image: linear-gradient(to bottom, #fcfbf8, #eee9df);
+    border: 1px solid #c7c0b2;
+    box-shadow: inset 0 1px 0 #ffffff;
+    color: #3b3630;
+    border-radius: 6px;
+    padding: 4px 7px;
+}
+headerbar button.titlebutton:hover {
+    background-image: linear-gradient(to bottom, #ffffff, #e6e0d4);
+    border-color: #b0a796;
+    color: #1c1916;
+}
+stackswitcher button, button {
+    background-image: linear-gradient(to bottom, #fcfbf8, #ede8de);
+    border: 1px solid #c7c0b2;
+    border-radius: 6px;
+    box-shadow: inset 0 1px 0 #ffffff, 0 1px 2px rgba(43, 39, 35, 0.05);
+    color: #2b2723;
+    padding: 5px 11px;
+}
+stackswitcher button:hover, button:hover {
+    background-image: linear-gradient(to bottom, #ffffff, #e5dfd3);
+    border-color: #afa696;
+    color: #1a1714;
+}
+stackswitcher button:checked, stackswitcher button:active, button:active {
+    background-image: linear-gradient(to bottom, #e4ddd0, #efeae0);
+    border-color: #a89e8c;
+    color: #1f1c18;
+    box-shadow: inset 0 2px 3px rgba(43, 39, 35, 0.14);
+}
+button:disabled {
+    opacity: 0.52;
+}
+button.card-wrapper-btn, button.card-wrapper-btn:hover, button.card-wrapper-btn:active {
+    background: transparent;
+    background-image: none;
+    border: none;
+    box-shadow: none;
+    padding: 0;
+}
+entry.search, entry, spinbutton {
+    background-image: linear-gradient(to bottom, #ffffff, #faf8f3);
+    border: 1px solid #c7c0b2;
+    border-radius: 6px;
+    box-shadow: inset 0 1px 2px rgba(43, 39, 35, 0.06);
+    color: #26231f;
+    padding: 4px 9px;
+}
+entry:focus, spinbutton:focus {
+    border-color: #b5834a;
+}
+combobox button {
+    background-image: linear-gradient(to bottom, #fcfbf8, #ede8de);
+    border-color: #c7c0b2;
+    color: #2b2723;
+}
+popover, menu {
+    background-color: #faf8f3;
+    border: 1px solid #c7c0b2;
+    color: #26231f;
+}
+menuitem:hover {
+    background-color: #e6decb;
+    color: #1a1714;
+}
+checkbutton {
+    color: #36312c;
+}
+checkbutton check {
+    background-color: #fcfbf8;
+    border: 1px solid #b5ada0;
+    border-radius: 4px;
+    min-width: 15px;
+    min-height: 15px;
+}
+checkbutton check:checked {
+    background-color: #8c6239;
+    border-color: #6e4b2a;
+    color: #ffffff;
+}
+progressbar trough {
+    background-color: #e6e0d4;
+    border: 1px solid #c7c0b2;
+    border-radius: 6px;
+    min-height: 18px;
+}
+progressbar progress {
+    background-image: linear-gradient(to bottom, #b5834a, #946635);
+    border-radius: 5px;
+}
+scrollbar slider {
+    background-color: #cbc4b6;
+    border-radius: 4px;
+    min-width: 7px;
+    min-height: 7px;
+}
+scrollbar slider:hover {
+    background-color: #b0a796;
+}
+.sidebar-panel {
+    background-color: #ede8de;
+    border-right: 1px solid #d4cec2;
+}
+.filter-section-title {
+    font-weight: 700;
+    font-size: 0.88em;
+    color: #5c554d;
+    margin-top: 6px;
+}
+.column-header {
+    font-weight: 700;
+    font-size: 1.02em;
+    color: #26231f;
+    padding-bottom: 6px;
+    border-bottom: 1px solid #d4cec2;
+}
+.diag-bar {
+    background-color: #faf8f3;
+    border: 1px solid #d4cec2;
+    border-radius: 6px;
+    padding: 6px 10px;
+    font-family: monospace;
+    font-size: 0.9em;
+    color: #47413a;
+}
+.game-card {
+    background-image: linear-gradient(to bottom, #fcfbf8, #f2eee6);
+    border: 1px solid #cfc8ba;
+    border-radius: 8px;
+    padding: 8px;
+    box-shadow: inset 0 1px 0 #ffffff, 0 2px 5px rgba(43, 39, 35, 0.06);
+}
+button.card-wrapper-btn:hover .game-card, .game-card:hover {
+    background-image: linear-gradient(to bottom, #ffffff, #ece6da);
+    border-color: #b09d82;
+    box-shadow: inset 0 1px 0 #ffffff, 0 3px 8px rgba(43, 39, 35, 0.11);
+}
+.game-cover-frame {
+    background-color: #e6e0d4;
+    border-radius: 5px;
+    border: 1px solid #cfc8ba;
+}
+.game-title {
+    font-weight: 700;
+    color: #24201c;
+}
+.game-meta {
+    font-size: 0.85em;
+    color: #6e675f;
+}
+.game-rating {
+    font-weight: 700;
+    font-size: 0.85em;
+    color: #b4690e;
+}
+.bevel-btn {
+    padding: 6px 14px;
+    font-weight: 600;
+}
+.accent-action {
+    background-image: linear-gradient(to bottom, #f5ead8, #e6d5ba);
+    border-color: #bfa682;
+    color: #3d2c18;
+    font-weight: 700;
+}
+.accent-action:hover {
+    background-image: linear-gradient(to bottom, #f9f0e1, #dec9a8);
+    border-color: #a88d67;
+    color: #2b1e10;
+}
+.play-action {
+    background-image: linear-gradient(to bottom, #4b7a57, #396144);
+    border-color: #2c4d35;
+    color: #ffffff;
+    font-weight: 700;
+}
+.play-action:hover {
+    background-image: linear-gradient(to bottom, #568a63, #426e4e);
+    border-color: #25422d;
+    color: #ffffff;
+}
+.danger-action {
+    background-image: linear-gradient(to bottom, #f7e6e4, #ebd2cf);
+    border-color: #cfb0ac;
+    color: #7a2e28;
+    font-weight: 600;
+}
+.danger-action:hover {
+    background-image: linear-gradient(to bottom, #a6443c, #8a352e);
+    border-color: #6e2722;
+    color: #ffffff;
+}
+
+scrolledwindow, scrolledwindow junction, scrolledwindow > viewport, frame, frame > border {
+    border: none;
+    box-shadow: none;
+    outline: none;
+    background-color: #f5f2eb;
+}
+undershoot.top, undershoot.bottom, undershoot.left, undershoot.right,
+overshoot.top, overshoot.bottom, overshoot.left, overshoot.right {
+    background: none;
+    border: none;
+    box-shadow: none;
+}
+
+stack, box, grid, paned, scrolledwindow, scrolledwindow > viewport, scrolledwindow > border, frame, frame > border {
+    background-color: #f5f2eb;
+    background-image: none;
+    border: none;
+    box-shadow: none;
+    outline: none;
+}
+.sidebar-panel {
+    background-color: #ede8de;
+    border-right: 1px solid #d4cec2;
+}
+.diag-bar {
+    background-color: #faf8f3;
+    border: 1px solid #d4cec2;
+}
+.game-card {
+    background-image: linear-gradient(to bottom, #fcfbf8, #f2eee6);
+    border: 1px solid #cfc8ba;
+    box-shadow: inset 0 1px 0 #ffffff, 0 2px 5px rgba(43, 39, 35, 0.06);
+}
+.game-cover-frame {
+    background-color: #e6e0d4;
+    border: 1px solid #cfc8ba;
+}
+
+window.csd, window.background, decoration {
+    background-color: #f5f2eb;
+    box-shadow: none;
+}
+scrolledwindow, scrolledwindow * {
+    border-color: transparent;
+    box-shadow: none;
+}
+
+* {
+    border-image: none;
+    -gtk-icon-shadow: none;
+    text-shadow: none;
+}
+scrolledwindow, scrolledwindow > viewport, scrolledwindow > border,
+scrolledwindow > undershoot, scrolledwindow > overshoot,
+frame, frame > border, stack, flowbox, viewport {
+    background-color: #f5f2eb;
+    background-image: none;
+    border: 0px none transparent;
+    border-image: none;
+    box-shadow: none;
+    outline: none;
+    margin: 0;
+    padding: 0;
+}
+
+viewport, scrolledwindow, flowbox, stack, box {
+    background-color: #f5f2eb;
+    background-image: linear-gradient(to bottom, #f5f2eb, #f5f2eb);
+}
+.sidebar-panel {
+    background-color: #ede8de;
+    background-image: linear-gradient(to bottom, #ede8de, #ede8de);
+}
+.game-card {
+    background-image: linear-gradient(to bottom, #fcfbf8, #f2eee6);
+}
+
+scrolledwindow, viewport, flowbox {
+    border: none;
+    outline: none;
+    box-shadow: none;
+    background-color: #f5f2eb;
+}
+
+flowbox { padding: 10px; background-color: #f5f2eb; }
+
+flowboxchild {
+    padding: 0;
+    margin: 0;
+    background: transparent;
+    background-image: none;
+    border: none;
+    box-shadow: none;
+}
+.game-cover-frame {
+    background-color: transparent;
+    background-image: none;
+    border: none;
+    border-radius: 5px;
+}

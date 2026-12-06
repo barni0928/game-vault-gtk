@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "game-vault-gtk"
+version = "1.1.0"
+description = "GTK3 game catalog, downloader, and Proton/Wine library manager for Linux"
+requires-python = ">=3.10"
+dependencies = ["PyGObject"]
+
+[project.scripts]
+game-vault = "game_vault.main:main"
